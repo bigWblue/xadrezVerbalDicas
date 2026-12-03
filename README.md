@@ -1,5 +1,7 @@
 [Lista de obras recomendadas no Fronteiras Invisíveis do Futebol](https://github.com/bigWblue/fronteirasDicas)
 
+0-100 | [101-200](https://github.com/bigWblue/xadrezVerbalDicas/blob/main/101-200/README.md)
+
 # Xadrez Verbal: Dicas Culturais do episódio 01 ao 100
 
 Uma lista de obras recomendadas no podcast [Xadrez Verbal](https://central3.com.br/category/podcasts/xadrez-verbal/) organizadas por livros, filmes, música e outros (documentários, séries, artigos, vídeos)
