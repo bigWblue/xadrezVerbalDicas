@@ -1,6 +1,6 @@
 [Lista de obras recomendadas no Fronteiras Invisíveis do Futebol](https://github.com/bigWblue/fronteirasDicas)
 
-0-100 | [101-200](https://github.com/bigWblue/xadrezVerbalDicas/blob/main/101-200/README.md)
+0-100 | [101-200](https://github.com/bigWblue/xadrezVerbalDicas/blob/main/101-200/README.md) | [201-300](https://github.com/bigWblue/xadrezVerbalDicas/blob/main/201-300/README.md)
 
 # Xadrez Verbal: Dicas Culturais do episódio 01 ao 100
 
