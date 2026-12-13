@@ -1,4 +1,4 @@
-[0-100](https://github.com/bigWblue/xadrezVerbalDicas/) | 101-200
+[0-100](https://github.com/bigWblue/xadrezVerbalDicas/) | 101-200 | [201-300](https://github.com/bigWblue/xadrezVerbalDicas/blob/main/201-300/README.md)
 
 # Xadrez Verbal: Dicas Culturais do episódio 101 ao 200
 
